@@ -29,7 +29,7 @@ public class Longest_Increasing_Subsequence_N_log_N {
 		int idx = -1;
 		while (si <= ei) {
 			int mid = (si + ei) / 2;
-			if (dp[mid] > item) {
+			if (dp[mid] >= item) {
 				idx = mid;
 				ei = mid - 1;
 			} else {
